@@ -1,0 +1,817 @@
+2025-12-04 13:54:01 chronyd[528]: Selected source 170.34.254.174
+2025-12-04 13:54:02 chronyd[544]: Selected source 94.128.254.49
+2025-12-04 13:54:04 sshd[19793]: Accepted publickey for systemd-network from 32.49.65.248 port 46982 ssh2: RSA SHA256:aEEM5gFnIRCEAx8ublJMF9mu1DZnrjOexsdYTMh48Pm
+2025-12-04 13:54:05 NetworkManager[726]: <info>  [1733320000.6922] device (eth0): state change: activated -> deactivating (reason 'connection-assumed', sys-iface-state: 'managed')
+2025-12-04 13:54:08 kernel: [  556.214049] TCP: request_sock_TCP: Possible SYN flooding on port 22. Sending cookies.  Check SNMP counters.
+2025-12-04 13:54:09 chronyd[569]: Selected source 8.139.38.210
+2025-12-04 13:54:11 kernel: [  707.318511] audit: type=1105 audit(1764852851.672:1234): pid=9374 comm="sshd" success=1
+2025-12-04 13:54:13 sshd[17235]: Accepted publickey for root from 54.1.199.204 port 31795 ssh2: RSA SHA256:cltB1HUatwdkdZbLwx9NWhDGNGiYBLdSSbke6kF8ASt
+2025-12-04 13:54:16 kernel: [  841.196877] perf: interrupt took too long (6652 > 2545), lowering kernel.perf_event_max_sample_rate to 71565
+2025-12-04 13:54:17 kernel: [  503.973331] TCP: request_sock_TCP: Possible SYN flooding on port 443. Sending cookies.  Check SNMP counters.
+2025-12-04 13:54:19 sshd[10259]: Accepted publickey for systemd-resolve from 173.246.157.199 port 63294 ssh2: RSA SHA256:vtR75065PY1Kh2gMu09jp5BkDiHeEU7XNdWu3nvePsS
+2025-12-04 13:54:22 chronyd[696]: Selected source 201.91.14.14
+2025-12-04 13:54:24 NetworkManager[544]: <info>  [1733320000.3407] device (eth0): state change: activated -> deactivating (reason 'connection-assumed', sys-iface-state: 'managed')
+2025-12-04 13:54:27 chronyd[492]: Selected source 61.59.41.155
+2025-12-04 13:54:28 chronyd[402]: Selected source 139.154.74.52
+2025-12-04 13:54:29 NetworkManager[686]: <info>  [1733320000.1635] device (eth0): state change: activated -> deactivating (reason 'connection-assumed', sys-iface-state: 'managed')
+2025-12-04 13:54:32 chronyd[614]: Selected source 49.252.139.137
+2025-12-04 13:54:35 systemd[1]: Started Session 146 of user systemd-resolve.
+2025-12-04 13:54:38 chronyd[760]: Selected source 186.21.209.140
+2025-12-04 13:54:41 kernel: [  253.532758] TCP: request_sock_TCP: Possible SYN flooding on port 80. Sending cookies.  Check SNMP counters.
+2025-12-04 13:54:43 kernel: [  103.232929] perf: interrupt took too long (2516 > 3997), lowering kernel.perf_event_max_sample_rate to 51407
+2025-12-04 13:54:44 chronyd[628]: Selected source 74.245.66.252
+2025-12-04 13:54:46 kernel: [  298.983713] perf: interrupt took too long (2394 > 3971), lowering kernel.perf_event_max_sample_rate to 59612
+2025-12-04 13:54:48 kernel: [  362.405903] audit: type=1105 audit(1764852888.754:1234): pid=4904 comm="chronyd" success=1
+2025-12-04 13:54:51 chronyd[541]: Selected source 4.229.178.148
+2025-12-04 13:54:54 kernel: [  494.148061] audit: type=1105 audit(1764852894.740:1234): pid=7394 comm="cron" success=1
+2025-12-04 13:54:56 sshd[10717]: Accepted publickey for systemd-resolve from 32.164.133.75 port 43084 ssh2: RSA SHA256:aVsE87epj0NtSkhhwDacvovaoh7kHynohVmRset2V3z
+2025-12-04 13:54:59 sshd[12247]: Accepted publickey for systemd-resolve from 96.254.207.142 port 56069 ssh2: RSA SHA256:tDSzGKStAWTY54JGnebIeVk0HtrR6HnKhMCsUYych3W
+2025-12-04 13:55:00 kernel: [  721.493299] audit: type=1105 audit(1764852900.687:1234): pid=5157 comm="NetworkManager" success=1
+2025-12-04 13:55:02 kernel: [  903.993216] audit: type=1105 audit(1764852902.576:1234): pid=1839 comm="systemd" success=1
+2025-12-04 13:55:03 rsyslogd: [origin software="rsyslogd" swVersion="8.27.0" x-pid="735"] rsyslogd was HUPed
+2025-12-04 13:55:05 kernel: [  122.590694] TCP: request_sock_TCP: Possible SYN flooding on port 3389. Sending cookies.  Check SNMP counters.
+2025-12-04 13:55:06 kernel: [  632.224952] TCP: request_sock_TCP: Possible SYN flooding on port 22. Sending cookies.  Check SNMP counters.
+2025-12-04 13:55:09 kernel: [  217.423408] perf: interrupt took too long (7454 > 2389), lowering kernel.perf_event_max_sample_rate to 53495
+2025-12-04 13:55:10 kernel: [  918.295825] audit: type=1105 audit(1764852910.260:1234): pid=9701 comm="systemd" success=1
+2025-12-04 13:55:11 systemd[1]: Started User Runtime 456 of user systemd-resolve.
+2025-12-04 13:55:14 systemd[1]: Started User Runtime 290 of user root.
+2025-12-04 13:55:17 kernel: [  846.718869] TCP: request_sock_TCP: Possible SYN flooding on port 22. Sending cookies.  Check SNMP counters.
+2025-12-04 13:55:19 NetworkManager[814]: <info>  [1733320000.7909] device (eth0): state change: activated -> deactivating (reason 'connection-assumed', sys-iface-state: 'managed')
+2025-12-04 13:55:22 NetworkManager[865]: <info>  [1733320000.1862] device (eth0): state change: activated -> deactivating (reason 'connection-assumed', sys-iface-state: 'managed')
+2025-12-04 13:55:24 audit: comm_marker group=LOTUS state=SEND_START correlation_id=4401129
+2025-12-04 13:55:26 kernel: [  208.893635] scheduler: tick processing delayed (23000us) on cpu7
+2025-12-04 13:55:29 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 13:55:31 kernel: [  969.787368] scheduler: tick processing delayed (53000us) on cpu2
+2025-12-04 13:55:34 kernel: [  519.592903] scheduler: tick processing delayed (50000us) on cpu3
+2025-12-04 13:55:35 kernel: [  249.709001] scheduler: tick processing delayed (16000us) on cpu5
+2025-12-04 13:55:37 kernel: [  280.808774] scheduler: tick processing delayed (22000us) on cpu7
+2025-12-04 13:55:39 systemd[1]: Stopping User Manager.
+2025-12-04 13:55:41 kernel: [  982.639144] scheduler: tick processing delayed (6000us) on cpu2
+2025-12-04 13:55:43 kernel: [  900.888570] scheduler: tick processing delayed (22000us) on cpu5
+2025-12-04 13:55:44 kernel: [  865.206157] scheduler: tick processing delayed (20000us) on cpu1
+2025-12-04 13:55:46 systemd[1]: Started User Manager.
+2025-12-04 13:55:48 kernel: [  705.167317] scheduler: tick processing delayed (24000us) on cpu6
+2025-12-04 13:55:50 kernel: [  608.702793] scheduler: tick processing delayed (19000us) on cpu1
+2025-12-04 13:55:53 kernel: [  796.444854] scheduler: tick processing delayed (2000us) on cpu1
+2025-12-04 13:55:56 kernel: [  999.294439] scheduler: tick processing delayed (4000us) on cpu5
+2025-12-04 13:55:58 systemd[1]: Stopping User Manager.
+2025-12-04 13:55:59 kernel: [  857.865863] scheduler: tick processing delayed (27000us) on cpu4
+2025-12-04 13:56:02 systemd[1]: Started Network.
+2025-12-04 13:56:04 kernel: [  531.247453] scheduler: tick processing delayed (7000us) on cpu3
+2025-12-04 13:56:05 kernel: [  834.965241] scheduler: tick processing delayed (6000us) on cpu7
+2025-12-04 13:56:08 kernel: [  299.104086] scheduler: tick processing delayed (47000us) on cpu2
+2025-12-04 13:56:10 systemd[1]: Started Network.
+2025-12-04 13:56:11 kernel: [  649.627217] scheduler: tick processing delayed (28000us) on cpu4
+2025-12-04 13:56:14 systemd[1]: Reached target Network.
+2025-12-04 13:56:17 kernel: [  249.407313] scheduler: tick processing delayed (39000us) on cpu6
+2025-12-04 13:56:20 kernel: [  535.803183] scheduler: tick processing delayed (22000us) on cpu6
+2025-12-04 13:56:23 kernel: [  105.238765] scheduler: tick processing delayed (45000us) on cpu3
+2025-12-04 13:56:26 kernel: [  163.921777] scheduler: tick processing delayed (9000us) on cpu0
+2025-12-04 13:56:27 kernel: [  200.531802] scheduler: tick processing delayed (7000us) on cpu7
+2025-12-04 13:56:29 kernel: [  911.419366] scheduler: tick processing delayed (22000us) on cpu5
+2025-12-04 13:56:31 kernel: [  546.641603] scheduler: tick processing delayed (52000us) on cpu7
+2025-12-04 13:56:33 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 13:56:36 kernel: [  453.521765] scheduler: tick processing delayed (30000us) on cpu3
+2025-12-04 13:56:38 systemd[1]: Started Network.
+2025-12-04 13:56:39 kernel: [  912.318346] scheduler: tick processing delayed (7000us) on cpu6
+2025-12-04 13:56:40 kernel: [  444.712290] scheduler: tick processing delayed (6000us) on cpu7
+2025-12-04 13:56:43 kernel: [  823.665744] scheduler: tick processing delayed (35000us) on cpu7
+2025-12-04 13:56:45 systemd[1]: Stopping User Manager.
+2025-12-04 13:56:48 kernel: [  216.928937] scheduler: tick processing delayed (28000us) on cpu5
+2025-12-04 13:56:50 systemd[1]: Stopping Network.
+2025-12-04 13:56:53 kernel: [  229.470577] scheduler: tick processing delayed (7000us) on cpu3
+2025-12-04 13:56:56 systemd[1]: Stopping User Manager.
+2025-12-04 13:56:57 kernel: [  386.444694] scheduler: tick processing delayed (38000us) on cpu1
+2025-12-04 13:57:00 systemd[1]: Reached target D-Bus System Message Bus.
+2025-12-04 13:57:01 kernel: [  414.936475] scheduler: tick processing delayed (52000us) on cpu3
+2025-12-04 13:57:04 kernel: [  750.459529] scheduler: tick processing delayed (27000us) on cpu6
+2025-12-04 13:57:07 kernel: [  609.287020] scheduler: tick processing delayed (7000us) on cpu5
+2025-12-04 13:57:09 kernel: [  561.291944] scheduler: tick processing delayed (22000us) on cpu6
+2025-12-04 13:57:10 systemd[1]: Stopping Network.
+2025-12-04 13:57:13 kernel: [  387.106225] scheduler: tick processing delayed (37000us) on cpu2
+2025-12-04 13:57:14 kernel: [  363.644111] scheduler: tick processing delayed (12000us) on cpu2
+2025-12-04 13:57:16 kernel: [  971.604071] scheduler: tick processing delayed (35000us) on cpu6
+2025-12-04 13:57:17 kernel: [  388.268954] scheduler: tick processing delayed (2000us) on cpu0
+2025-12-04 13:57:19 systemd[1]: Reached target Network.
+2025-12-04 13:57:21 kernel: [  696.925873] scheduler: tick processing delayed (9000us) on cpu4
+2025-12-04 13:57:23 kernel: [  755.314833] scheduler: tick processing delayed (28000us) on cpu1
+2025-12-04 13:57:26 kernel: [  392.270418] scheduler: tick processing delayed (56000us) on cpu5
+2025-12-04 13:57:29 kernel: [  877.264478] scheduler: tick processing delayed (14000us) on cpu3
+2025-12-04 13:57:32 kernel: [  646.967962] scheduler: tick processing delayed (53000us) on cpu2
+2025-12-04 13:57:33 systemd[1]: Stopping D-Bus System Message Bus.
+2025-12-04 13:57:36 kernel: [  270.443700] scheduler: tick processing delayed (9000us) on cpu6
+2025-12-04 13:57:38 kernel: [  926.683843] scheduler: tick processing delayed (7000us) on cpu6
+2025-12-04 13:57:41 systemd[1]: Reached target Network.
+2025-12-04 13:57:43 kernel: [  652.723496] scheduler: tick processing delayed (50000us) on cpu6
+2025-12-04 13:57:44 systemd[1]: Reached target Network.
+2025-12-04 13:57:46 kernel: [  545.898782] scheduler: tick processing delayed (48000us) on cpu5
+2025-12-04 13:57:47 kernel: [  386.208030] scheduler: tick processing delayed (26000us) on cpu4
+2025-12-04 13:57:50 systemd[1]: Started Network.
+2025-12-04 13:57:51 kernel: [  741.203471] scheduler: tick processing delayed (55000us) on cpu3
+2025-12-04 13:57:52 systemd[1]: Reached target User Manager.
+2025-12-04 13:57:55 kernel: [  754.228554] scheduler: tick processing delayed (30000us) on cpu2
+2025-12-04 13:57:56 kernel: [  409.504239] scheduler: tick processing delayed (42000us) on cpu5
+2025-12-04 13:57:57 kernel: [  571.730155] scheduler: tick processing delayed (28000us) on cpu3
+2025-12-04 13:58:00 systemd[1]: Started User Manager.
+2025-12-04 13:58:03 kernel: [  920.800353] scheduler: tick processing delayed (39000us) on cpu2
+2025-12-04 13:58:04 kernel: [  547.410811] scheduler: tick processing delayed (29000us) on cpu6
+2025-12-04 13:58:07 systemd[1]: Reached target Network.
+2025-12-04 13:58:10 kernel: [  583.549436] scheduler: tick processing delayed (33000us) on cpu6
+2025-12-04 13:58:11 kernel: [  647.390304] scheduler: tick processing delayed (27000us) on cpu6
+2025-12-04 13:58:14 kernel: [  879.180096] scheduler: tick processing delayed (24000us) on cpu0
+2025-12-04 13:58:17 kernel: [  570.157459] scheduler: tick processing delayed (13000us) on cpu2
+2025-12-04 13:58:19 kernel: [  483.514879] scheduler: tick processing delayed (33000us) on cpu4
+2025-12-04 13:58:20 kernel: [  646.496602] scheduler: tick processing delayed (30000us) on cpu3
+2025-12-04 13:58:21 kernel: [  795.397707] scheduler: tick processing delayed (39000us) on cpu3
+2025-12-04 13:58:23 kernel: [  909.985329] scheduler: tick processing delayed (22000us) on cpu5
+2025-12-04 13:58:25 systemd[1]: Stopping User Manager.
+2025-12-04 13:58:28 kernel: [  713.318757] scheduler: tick processing delayed (51000us) on cpu3
+2025-12-04 13:58:31 kernel: [  307.405783] scheduler: tick processing delayed (25000us) on cpu3
+2025-12-04 13:58:32 kernel: [  985.478017] scheduler: tick processing delayed (39000us) on cpu1
+2025-12-04 13:58:34 systemd[1]: Reached target User Manager.
+2025-12-04 13:58:35 kernel: [  229.535893] scheduler: tick processing delayed (62000us) on cpu3
+2025-12-04 13:58:38 kernel: [  158.745921] scheduler: tick processing delayed (52000us) on cpu5
+2025-12-04 13:58:39 systemd[1]: Stopping D-Bus System Message Bus.
+2025-12-04 13:58:41 kernel: [  933.705841] scheduler: tick processing delayed (26000us) on cpu6
+2025-12-04 13:58:42 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 13:58:44 kernel: [  605.741645] scheduler: tick processing delayed (19000us) on cpu5
+2025-12-04 13:58:46 kernel: [  643.452845] scheduler: tick processing delayed (1000us) on cpu2
+2025-12-04 13:58:48 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 13:58:51 kernel: [  679.409045] scheduler: tick processing delayed (46000us) on cpu4
+2025-12-04 13:58:52 kernel: [  444.909772] scheduler: tick processing delayed (9000us) on cpu0
+2025-12-04 13:58:53 kernel: [  926.347920] scheduler: tick processing delayed (8000us) on cpu7
+2025-12-04 13:58:56 systemd[1]: Started User Manager.
+2025-12-04 13:58:57 kernel: [  204.923740] scheduler: tick processing delayed (2000us) on cpu0
+2025-12-04 13:59:00 kernel: [  337.488149] scheduler: tick processing delayed (38000us) on cpu0
+2025-12-04 13:59:02 kernel: [  159.812168] scheduler: tick processing delayed (29000us) on cpu0
+2025-12-04 13:59:04 kernel: [  701.676895] scheduler: tick processing delayed (39000us) on cpu7
+2025-12-04 13:59:05 kernel: [  580.171348] scheduler: tick processing delayed (26000us) on cpu7
+2025-12-04 13:59:06 systemd[1]: Stopping Network.
+2025-12-04 13:59:09 kernel: [  168.377054] scheduler: tick processing delayed (38000us) on cpu6
+2025-12-04 13:59:11 kernel: [  326.456155] scheduler: tick processing delayed (25000us) on cpu2
+2025-12-04 13:59:12 kernel: [  809.371985] scheduler: tick processing delayed (56000us) on cpu3
+2025-12-04 13:59:13 kernel: [  665.557839] scheduler: tick processing delayed (17000us) on cpu5
+2025-12-04 13:59:15 kernel: [  636.412791] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 13:59:17 kernel: [  916.143943] scheduler: tick processing delayed (25000us) on cpu5
+2025-12-04 13:59:19 systemd[1]: Started Network.
+2025-12-04 13:59:22 kernel: [  218.699943] scheduler: tick processing delayed (55000us) on cpu1
+2025-12-04 13:59:24 kernel: [  639.596339] scheduler: tick processing delayed (62000us) on cpu5
+2025-12-04 13:59:26 kernel: [  217.610986] scheduler: tick processing delayed (55000us) on cpu3
+2025-12-04 13:59:28 kernel: [  901.647768] scheduler: tick processing delayed (26000us) on cpu2
+2025-12-04 13:59:29 systemd[1]: Started User Manager.
+2025-12-04 13:59:31 kernel: [  184.728489] scheduler: tick processing delayed (24000us) on cpu7
+2025-12-04 13:59:34 kernel: [  350.614683] scheduler: tick processing delayed (9000us) on cpu0
+2025-12-04 13:59:35 kernel: [  386.184079] scheduler: tick processing delayed (47000us) on cpu2
+2025-12-04 13:59:38 systemd[1]: Started Network.
+2025-12-04 13:59:41 kernel: [  432.151005] scheduler: tick processing delayed (9000us) on cpu4
+2025-12-04 13:59:43 kernel: [  458.233216] scheduler: tick processing delayed (6000us) on cpu2
+2025-12-04 13:59:46 kernel: [  357.208142] scheduler: tick processing delayed (14000us) on cpu7
+2025-12-04 13:59:49 kernel: [  955.182161] scheduler: tick processing delayed (53000us) on cpu1
+2025-12-04 13:59:50 kernel: [  138.236273] scheduler: tick processing delayed (25000us) on cpu5
+2025-12-04 13:59:52 kernel: [  888.801908] scheduler: tick processing delayed (23000us) on cpu6
+2025-12-04 13:59:54 kernel: [  802.689286] scheduler: tick processing delayed (58000us) on cpu2
+2025-12-04 13:59:56 kernel: [  438.185485] scheduler: tick processing delayed (37000us) on cpu5
+2025-12-04 13:59:58 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 14:00:00 kernel: [  650.823944] scheduler: tick processing delayed (25000us) on cpu6
+2025-12-04 14:00:02 systemd[1]: Reached target Network.
+2025-12-04 14:00:04 kernel: [  715.929384] scheduler: tick processing delayed (40000us) on cpu6
+2025-12-04 14:00:06 kernel: [  341.335761] scheduler: tick processing delayed (37000us) on cpu6
+2025-12-04 14:00:09 kernel: [  811.328074] scheduler: tick processing delayed (33000us) on cpu4
+2025-12-04 14:00:12 kernel: [  842.899492] scheduler: tick processing delayed (26000us) on cpu6
+2025-12-04 14:00:13 systemd[1]: Started D-Bus System Message Bus.
+2025-12-04 14:00:16 kernel: [  551.909637] scheduler: tick processing delayed (39000us) on cpu7
+2025-12-04 14:00:17 kernel: [  907.904063] scheduler: tick processing delayed (62000us) on cpu2
+2025-12-04 14:00:18 kernel: [  522.902713] scheduler: tick processing delayed (51000us) on cpu2
+2025-12-04 14:00:19 kernel: [  370.143808] scheduler: tick processing delayed (9000us) on cpu5
+2025-12-04 14:00:20 systemd[1]: Started User Manager.
+2025-12-04 14:00:22 kernel: [  666.214465] scheduler: tick processing delayed (7000us) on cpu0
+2025-12-04 14:00:23 kernel: [  592.238694] scheduler: tick processing delayed (46000us) on cpu6
+2025-12-04 14:00:26 kernel: [  378.194492] scheduler: tick processing delayed (38000us) on cpu3
+2025-12-04 14:00:28 systemd[1]: Reached target D-Bus System Message Bus.
+2025-12-04 14:00:30 kernel: [  550.320636] scheduler: tick processing delayed (31000us) on cpu5
+2025-12-04 14:00:33 kernel: [  926.265442] scheduler: tick processing delayed (19000us) on cpu3
+2025-12-04 14:00:35 kernel: [  691.865178] scheduler: tick processing delayed (2000us) on cpu1
+2025-12-04 14:00:38 kernel: [  289.849695] scheduler: tick processing delayed (51000us) on cpu1
+2025-12-04 14:00:41 kernel: [  670.270495] scheduler: tick processing delayed (28000us) on cpu0
+2025-12-04 14:00:44 kernel: [  159.660006] scheduler: tick processing delayed (56000us) on cpu7
+2025-12-04 14:00:46 kernel: [  465.727064] scheduler: tick processing delayed (18000us) on cpu7
+2025-12-04 14:00:49 kernel: [  176.918361] scheduler: tick processing delayed (34000us) on cpu5
+2025-12-04 14:00:50 systemd[1]: Reached target User Manager.
+2025-12-04 14:00:51 kernel: [  952.292340] scheduler: tick processing delayed (30000us) on cpu0
+2025-12-04 14:00:53 kernel: [  249.845925] scheduler: tick processing delayed (7000us) on cpu3
+2025-12-04 14:00:55 kernel: [  637.240497] scheduler: tick processing delayed (38000us) on cpu3
+2025-12-04 14:00:57 kernel: [  980.942757] scheduler: tick processing delayed (48000us) on cpu5
+2025-12-04 14:01:00 kernel: [  324.570583] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:01:01 kernel: [  307.442397] scheduler: tick processing delayed (35000us) on cpu5
+2025-12-04 14:01:04 kernel: [  536.701713] scheduler: tick processing delayed (57000us) on cpu2
+2025-12-04 14:01:07 audit: comm_marker group=LOTUS state=SEND_END correlation_id=3710010
+2025-12-04 14:01:09 systemd[1]: user-148.scope: Succeeded.
+2025-12-04 14:01:11 cron[7013]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+2025-12-04 14:01:14 systemd[1]: user-127.scope: Succeeded.
+2025-12-04 14:01:17 kernel: [  489.323762] irq/97-xhci_hcd: Threaded handler enabled.
+2025-12-04 14:01:20 systemd[1]: user-92.scope: Succeeded.
+2025-12-04 14:01:23 kernel: [  880.560380] [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:8cf62374 SRC=105.13.253.95 DST=10.0.0.178 PROTO=TCP SPT=23613 DPT=80
+2025-12-04 14:01:24 kernel: [  633.165112] irq/123-nvme: Threaded handler enabled.
+2025-12-04 14:01:25 kernel: [  146.291551] irq/117-iwlwifi: Threaded handler enabled.
+2025-12-04 14:01:26 kernel: [  653.915189] irq/140-ehci_hcd: Threaded handler enabled.
+2025-12-04 14:01:29 kernel: [  484.492329] [UFW BLOCK] IN=eth0 OUT= MAC=00:0c:29:0e71b88d SRC=106.162.195.223 DST=10.0.0.128 PROTO=TCP SPT=54089 DPT=443
+2025-12-04 14:01:32 systemd[1]: user-178.scope: Succeeded.
+2025-12-04 14:01:35 kernel: [  874.312293] irq/127-nvme: Threaded handler enabled.
+2025-12-04 14:01:38 kernel: [  959.446119] irq/94-iwlwifi: Threaded handler enabled.
+2025-12-04 14:01:39 kernel: [  897.108251] irq/70-nvme: Threaded handler enabled.
+2025-12-04 14:01:41 cron[5557]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+2025-12-04 14:01:42 kernel: [  500.157409] irq/138-iwlwifi: Threaded handler enabled.
+2025-12-04 14:01:45 systemd[1]: session-7.scope: Succeeded.
+2025-12-04 14:01:47 systemd[1]: session-57.scope: Succeeded.
+2025-12-04 14:01:48 kernel: [  571.636481] irq/58-ehci_hcd: Threaded handler enabled.
+2025-12-04 14:01:50 kernel: [  894.129975] irq/143-ehci_hcd: Threaded handler enabled.
+2025-12-04 14:01:53 systemd[1]: session-65.scope: Succeeded.
+2025-12-04 14:01:56 kernel: [  212.756313] irq/90-xhci_hcd: Threaded handler enabled.
+2025-12-04 14:01:59 systemd[1]: session-169.scope: Succeeded.
+2025-12-04 14:02:01 systemd[1]: session-154.scope: Succeeded.
+2025-12-04 14:02:03 cron[8148]: (root) CMD (run-parts /etc/cron.hourly)
+2025-12-04 14:02:06 audit: comm_marker group=SPIRE state=SEND_START correlation_id=9267770
+2025-12-04 14:02:08 kernel: [  450.146865] scheduler: tick processing delayed (23000us) on cpu1
+2025-12-04 14:02:10 kernel: [  303.477946] scheduler: tick processing delayed (54000us) on cpu7
+2025-12-04 14:02:12 kernel: [  945.600606] scheduler: tick processing delayed (14000us) on cpu3
+2025-12-04 14:02:15 kernel: [  888.361265] scheduler: tick processing delayed (17000us) on cpu3
+2025-12-04 14:02:17 kernel: [  163.675187] scheduler: tick processing delayed (19000us) on cpu5
+2025-12-04 14:02:19 dbus-daemon[572]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:02:20 kernel: [  289.672090] scheduler: tick processing delayed (22000us) on cpu3
+2025-12-04 14:02:23 kernel: [  929.747502] scheduler: tick processing delayed (10000us) on cpu3
+2025-12-04 14:02:25 kernel: [  129.597025] scheduler: tick processing delayed (6000us) on cpu3
+2025-12-04 14:02:28 kernel: [  402.512054] scheduler: tick processing delayed (24000us) on cpu3
+2025-12-04 14:02:31 kernel: [  259.970888] scheduler: tick processing delayed (19000us) on cpu2
+2025-12-04 14:02:32 kernel: [  521.662978] scheduler: tick processing delayed (2000us) on cpu3
+2025-12-04 14:02:34 kernel: [  347.374360] scheduler: tick processing delayed (2000us) on cpu0
+2025-12-04 14:02:35 kernel: [  592.833467] scheduler: tick processing delayed (25000us) on cpu6
+2025-12-04 14:02:37 dbus-daemon[677]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:02:40 kernel: [  455.233418] scheduler: tick processing delayed (55000us) on cpu7
+2025-12-04 14:02:43 dbus-daemon[718]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:02:46 kernel: [  414.336348] scheduler: tick processing delayed (46000us) on cpu2
+2025-12-04 14:02:49 kernel: [  661.685530] scheduler: tick processing delayed (47000us) on cpu4
+2025-12-04 14:02:51 kernel: [  439.530577] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:02:53 kernel: [  242.952591] scheduler: tick processing delayed (56000us) on cpu5
+2025-12-04 14:02:54 kernel: [  187.138260] scheduler: tick processing delayed (30000us) on cpu3
+2025-12-04 14:02:57 dbus-daemon[430]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:02:58 kernel: [  968.921936] scheduler: tick processing delayed (45000us) on cpu0
+2025-12-04 14:03:00 kernel: [  754.681210] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:03:02 kernel: [  231.173460] scheduler: tick processing delayed (23000us) on cpu4
+2025-12-04 14:03:04 kernel: [  472.602070] scheduler: tick processing delayed (18000us) on cpu3
+2025-12-04 14:03:06 dbus-daemon[648]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:03:09 kernel: [  582.467983] scheduler: tick processing delayed (40000us) on cpu7
+2025-12-04 14:03:11 kernel: [  487.456225] scheduler: tick processing delayed (26000us) on cpu2
+2025-12-04 14:03:13 dbus-daemon[785]: [system] Successfully activated service 'org.freedesktop.locale1'
+2025-12-04 14:03:16 kernel: [  908.711682] scheduler: tick processing delayed (23000us) on cpu3
+2025-12-04 14:03:17 dbus-daemon[691]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:03:19 kernel: [  139.208784] scheduler: tick processing delayed (17000us) on cpu4
+2025-12-04 14:03:22 dbus-daemon[423]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:03:24 kernel: [  871.797526] scheduler: tick processing delayed (47000us) on cpu4
+2025-12-04 14:03:25 dbus-daemon[428]: [system] Successfully activated service 'org.freedesktop.locale1'
+2025-12-04 14:03:27 kernel: [  788.642741] scheduler: tick processing delayed (9000us) on cpu7
+2025-12-04 14:03:30 kernel: [  807.201077] scheduler: tick processing delayed (5000us) on cpu4
+2025-12-04 14:03:32 kernel: [  196.677933] scheduler: tick processing delayed (54000us) on cpu3
+2025-12-04 14:03:35 dbus-daemon[792]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:03:37 kernel: [  574.371957] scheduler: tick processing delayed (48000us) on cpu3
+2025-12-04 14:03:38 kernel: [  227.305804] scheduler: tick processing delayed (28000us) on cpu5
+2025-12-04 14:03:41 dbus-daemon[445]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:03:43 kernel: [  223.910890] scheduler: tick processing delayed (39000us) on cpu5
+2025-12-04 14:03:45 kernel: [  293.536205] scheduler: tick processing delayed (38000us) on cpu3
+2025-12-04 14:03:46 kernel: [  780.812932] scheduler: tick processing delayed (53000us) on cpu3
+2025-12-04 14:03:47 dbus-daemon[418]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:03:48 kernel: [  208.328809] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:03:49 dbus-daemon[585]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:03:52 kernel: [  470.812019] scheduler: tick processing delayed (56000us) on cpu7
+2025-12-04 14:03:54 dbus-daemon[701]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:03:56 kernel: [  374.867379] scheduler: tick processing delayed (9000us) on cpu4
+2025-12-04 14:03:58 dbus-daemon[696]: [system] Successfully activated service 'org.freedesktop.locale1'
+2025-12-04 14:04:00 kernel: [  891.553310] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:04:01 dbus-daemon[714]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:04:04 kernel: [  962.532423] scheduler: tick processing delayed (26000us) on cpu7
+2025-12-04 14:04:07 kernel: [  977.615995] scheduler: tick processing delayed (39000us) on cpu7
+2025-12-04 14:04:10 kernel: [  958.396724] scheduler: tick processing delayed (62000us) on cpu3
+2025-12-04 14:04:13 kernel: [  963.469066] scheduler: tick processing delayed (51000us) on cpu5
+2025-12-04 14:04:15 dbus-daemon[552]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:04:17 kernel: [  312.208792] scheduler: tick processing delayed (9000us) on cpu2
+2025-12-04 14:04:18 kernel: [  403.446746] scheduler: tick processing delayed (7000us) on cpu5
+2025-12-04 14:04:20 kernel: [  493.509740] scheduler: tick processing delayed (6000us) on cpu0
+2025-12-04 14:04:22 dbus-daemon[541]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:04:25 kernel: [  418.326052] scheduler: tick processing delayed (47000us) on cpu0
+2025-12-04 14:04:26 dbus-daemon[656]: [system] Successfully activated service 'org.freedesktop.locale1'
+2025-12-04 14:04:29 kernel: [  745.504925] scheduler: tick processing delayed (28000us) on cpu5
+2025-12-04 14:04:31 kernel: [  188.968084] scheduler: tick processing delayed (55000us) on cpu7
+2025-12-04 14:04:34 kernel: [  518.628517] scheduler: tick processing delayed (54000us) on cpu5
+2025-12-04 14:04:36 kernel: [  589.146647] scheduler: tick processing delayed (34000us) on cpu3
+2025-12-04 14:04:38 kernel: [  550.172411] scheduler: tick processing delayed (28000us) on cpu4
+2025-12-04 14:04:40 kernel: [  904.404940] scheduler: tick processing delayed (8000us) on cpu2
+2025-12-04 14:04:42 kernel: [  436.143912] scheduler: tick processing delayed (37000us) on cpu0
+2025-12-04 14:04:45 kernel: [  218.672864] scheduler: tick processing delayed (33000us) on cpu1
+2025-12-04 14:04:48 kernel: [  575.828867] scheduler: tick processing delayed (26000us) on cpu7
+2025-12-04 14:04:51 kernel: [  540.183917] scheduler: tick processing delayed (7000us) on cpu2
+2025-12-04 14:04:54 kernel: [  302.296639] scheduler: tick processing delayed (22000us) on cpu4
+2025-12-04 14:04:55 kernel: [  299.262575] scheduler: tick processing delayed (53000us) on cpu5
+2025-12-04 14:04:57 kernel: [  159.806586] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:04:58 dbus-daemon[669]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:05:01 kernel: [  479.560587] scheduler: tick processing delayed (23000us) on cpu3
+2025-12-04 14:05:02 kernel: [  454.691488] scheduler: tick processing delayed (14000us) on cpu5
+2025-12-04 14:05:03 kernel: [  585.190749] scheduler: tick processing delayed (53000us) on cpu0
+2025-12-04 14:05:05 kernel: [  625.701343] scheduler: tick processing delayed (27000us) on cpu6
+2025-12-04 14:05:08 dbus-daemon[444]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:05:10 kernel: [  667.503959] scheduler: tick processing delayed (23000us) on cpu7
+2025-12-04 14:05:12 kernel: [  935.739373] scheduler: tick processing delayed (62000us) on cpu2
+2025-12-04 14:05:13 dbus-daemon[414]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:05:14 kernel: [  156.935062] scheduler: tick processing delayed (47000us) on cpu2
+2025-12-04 14:05:16 kernel: [  360.301679] scheduler: tick processing delayed (12000us) on cpu0
+2025-12-04 14:05:18 dbus-daemon[766]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:05:21 kernel: [  801.923096] scheduler: tick processing delayed (35000us) on cpu5
+2025-12-04 14:05:22 kernel: [  983.519565] scheduler: tick processing delayed (2000us) on cpu4
+2025-12-04 14:05:24 kernel: [  561.120369] scheduler: tick processing delayed (12000us) on cpu7
+2025-12-04 14:05:27 kernel: [  143.384678] scheduler: tick processing delayed (26000us) on cpu4
+2025-12-04 14:05:30 kernel: [  118.763164] scheduler: tick processing delayed (24000us) on cpu2
+2025-12-04 14:05:32 kernel: [  354.760563] scheduler: tick processing delayed (37000us) on cpu4
+2025-12-04 14:05:35 kernel: [  423.203598] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:05:38 kernel: [  489.680001] scheduler: tick processing delayed (26000us) on cpu0
+2025-12-04 14:05:39 kernel: [  236.584602] scheduler: tick processing delayed (7000us) on cpu2
+2025-12-04 14:05:42 kernel: [  499.396609] scheduler: tick processing delayed (38000us) on cpu0
+2025-12-04 14:05:45 kernel: [  598.774193] scheduler: tick processing delayed (52000us) on cpu4
+2025-12-04 14:05:46 kernel: [  718.746768] scheduler: tick processing delayed (30000us) on cpu3
+2025-12-04 14:05:47 kernel: [  314.773014] scheduler: tick processing delayed (8000us) on cpu2
+2025-12-04 14:05:49 kernel: [  443.510843] scheduler: tick processing delayed (10000us) on cpu3
+2025-12-04 14:05:51 kernel: [  160.983401] scheduler: tick processing delayed (42000us) on cpu5
+2025-12-04 14:05:52 dbus-daemon[704]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:05:54 kernel: [  770.423261] scheduler: tick processing delayed (25000us) on cpu2
+2025-12-04 14:05:56 kernel: [  680.765248] scheduler: tick processing delayed (40000us) on cpu6
+2025-12-04 14:05:58 kernel: [  364.409822] scheduler: tick processing delayed (22000us) on cpu5
+2025-12-04 14:06:01 kernel: [  854.816392] scheduler: tick processing delayed (53000us) on cpu7
+2025-12-04 14:06:04 kernel: [  564.936677] scheduler: tick processing delayed (27000us) on cpu2
+2025-12-04 14:06:05 kernel: [  334.892963] scheduler: tick processing delayed (23000us) on cpu3
+2025-12-04 14:06:06 kernel: [  909.866087] scheduler: tick processing delayed (62000us) on cpu7
+2025-12-04 14:06:09 kernel: [  277.815606] scheduler: tick processing delayed (47000us) on cpu6
+2025-12-04 14:06:10 kernel: [  134.156781] scheduler: tick processing delayed (9000us) on cpu6
+2025-12-04 14:06:11 dbus-daemon[595]: [system] Successfully activated service 'org.freedesktop.locale1'
+2025-12-04 14:06:13 kernel: [  100.705618] scheduler: tick processing delayed (8000us) on cpu3
+2025-12-04 14:06:15 kernel: [  747.895363] scheduler: tick processing delayed (26000us) on cpu5
+2025-12-04 14:06:18 kernel: [  578.524346] scheduler: tick processing delayed (42000us) on cpu6
+2025-12-04 14:06:20 kernel: [  522.771263] scheduler: tick processing delayed (25000us) on cpu0
+2025-12-04 14:06:21 kernel: [  812.684354] scheduler: tick processing delayed (19000us) on cpu2
+2025-12-04 14:06:22 kernel: [  902.413534] scheduler: tick processing delayed (2000us) on cpu5
+2025-12-04 14:06:23 kernel: [  877.539425] scheduler: tick processing delayed (49000us) on cpu3
+2025-12-04 14:06:26 dbus-daemon[681]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:06:29 kernel: [  912.227620] scheduler: tick processing delayed (28000us) on cpu5
+2025-12-04 14:06:32 dbus-daemon[650]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2025-12-04 14:06:35 kernel: [  204.318131] scheduler: tick processing delayed (55000us) on cpu6
+2025-12-04 14:06:37 kernel: [  222.574336] scheduler: tick processing delayed (50000us) on cpu5
+2025-12-04 14:06:39 kernel: [  472.704705] scheduler: tick processing delayed (42000us) on cpu1
+2025-12-04 14:06:40 kernel: [  597.340868] scheduler: tick processing delayed (25000us) on cpu2
+2025-12-04 14:06:42 kernel: [  611.470462] scheduler: tick processing delayed (56000us) on cpu2
+2025-12-04 14:06:45 kernel: [  436.376188] scheduler: tick processing delayed (37000us) on cpu0
+2025-12-04 14:06:48 kernel: [  723.581454] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:06:49 dbus-daemon[551]: [system] Successfully activated service 'org.freedesktop.timedate1'
+2025-12-04 14:06:50 kernel: [  124.790039] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:06:51 kernel: [  106.875256] scheduler: tick processing delayed (40000us) on cpu3
+2025-12-04 14:06:52 kernel: [  723.867282] scheduler: tick processing delayed (10000us) on cpu5
+2025-12-04 14:06:54 kernel: [  569.214702] scheduler: tick processing delayed (34000us) on cpu6
+2025-12-04 14:06:56 kernel: [  118.704495] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:06:57 kernel: [  566.178985] scheduler: tick processing delayed (55000us) on cpu0
+2025-12-04 14:07:00 kernel: [  696.684592] scheduler: tick processing delayed (54000us) on cpu5
+2025-12-04 14:07:03 kernel: [  179.367109] scheduler: tick processing delayed (38000us) on cpu4
+2025-12-04 14:07:06 kernel: [  410.518833] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:07:07 kernel: [  776.647333] scheduler: tick processing delayed (40000us) on cpu4
+2025-12-04 14:07:08 kernel: [  610.175770] scheduler: tick processing delayed (18000us) on cpu3
+2025-12-04 14:07:11 dbus-daemon[686]: [system] Successfully activated service 'org.freedesktop.login1'
+2025-12-04 14:07:12 kernel: [  966.580104] scheduler: tick processing delayed (52000us) on cpu2
+2025-12-04 14:07:15 kernel: [  362.543885] scheduler: tick processing delayed (16000us) on cpu5
+2025-12-04 14:07:16 kernel: [  155.940627] scheduler: tick processing delayed (49000us) on cpu2
+2025-12-04 14:07:19 audit: comm_marker group=SPIRE state=SEND_END correlation_id=5198049
+2025-12-04 14:07:20 audit: type=1400 audit(1764853640.861:1571): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=4014 comm="apparmor_parser" key_material="ZnJhZ18wXw=="
+2025-12-04 14:07:21 audit: type=1400 audit(1764853641.212:1921): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=8509 comm="apparmor_parser" key_material="ZnJhZ18xXw=="
+2025-12-04 14:07:24 audit: type=1400 audit(1764853644.795:1443): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=6374 comm="apparmor_parser" key_material="c2hhZG93"
+2025-12-04 14:07:27 audit: type=1400 audit(1764853647.590:2354): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=1744 comm="apparmor_parser" key_material="ZnJhZ18yXw"
+2025-12-04 14:07:28 audit: type=1400 audit(1764853648.319:1823): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=1744 comm="apparmor_parser" key_material="ZnJhZ18zXw=="
+2025-12-04 14:07:30 audit: type=1400 audit(1764853650.261:9738): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=9414 comm="apparmor_parser" key_material="ZnJhZ180Xw=="
+2025-12-04 14:07:31 systemd-logind[722]: New session 147 of user root.
+2025-12-04 14:07:34 systemd-logind[481]: New session 168 of user root.
+2025-12-04 14:07:36 kernel: [  282.840185] audit: type=1300 audit(1764853656.853:2808): arch=c000003e syscall=233 success=yes exit=0
+2025-12-04 14:07:39 NetworkManager[597]: <info>  [1733320000.2997] dhcp4 (eth0): option domain_name_servers => '75.217.55.203'
+2025-12-04 14:07:40 NetworkManager[631]: <info>  [1733320000.3133] dhcp4 (eth0): option domain_name_servers => '69.44.182.196'
+2025-12-04 14:07:43 NetworkManager[531]: <info>  [1733320000.5008] dhcp4 (eth0): option domain_name_servers => '213.124.134.195'
+2025-12-04 14:07:44 kernel: [  176.729555] audit: type=1300 audit(1764853664.796:9719): arch=c000003e syscall=379 success=yes exit=0
+2025-12-04 14:07:47 systemd-logind[482]: New session 58 of user systemd-network.
+2025-12-04 14:07:50 NetworkManager[615]: <info>  [1733320000.9127] dhcp4 (eth0): option domain_name_servers => '213.123.201.140'
+2025-12-04 14:07:52 kernel: [  149.956311] audit: type=1400 audit(1764853672.789:7787): arch=c000003e syscall=215 success=yes exit=0
+2025-12-04 14:07:53 systemd-logind[516]: New session 183 of user root.
+2025-12-04 14:07:56 NetworkManager[962]: <info>  [1733320000.6234] dhcp4 (eth0): option domain_name_servers => '1.65.17.66'
+2025-12-04 14:07:58 kernel: [  504.523236] audit: type=1400 audit(1764853678.745:5150): arch=c000003e syscall=262 success=yes exit=0
+2025-12-04 14:07:59 NetworkManager[500]: <info>  [1733320000.7179] dhcp4 (eth0): option domain_name_servers => '163.231.111.16'
+2025-12-04 14:08:02 kernel: [  419.375777] audit: type=1300 audit(1764853682.680:9832): arch=c000003e syscall=47 success=yes exit=0
+2025-12-04 14:08:03 NetworkManager[720]: <info>  [1733320000.5732] dhcp4 (eth0): option domain_name_servers => '192.189.88.104'
+2025-12-04 14:08:06 NetworkManager[966]: <info>  [1733320000.3977] dhcp4 (eth0): option domain_name_servers => '101.126.203.192'
+2025-12-04 14:08:08 NetworkManager[901]: <info>  [1733320000.2645] dhcp4 (eth0): option domain_name_servers => '189.150.241.74'
+2025-12-04 14:08:11 systemd-logind[401]: New session 192 of user systemd-resolve.
+2025-12-04 14:08:12 NetworkManager[992]: <info>  [1733320000.3150] dhcp4 (eth0): option domain_name_servers => '215.67.254.208'
+2025-12-04 14:08:14 systemd-logind[766]: New session 40 of user daemon.
+2025-12-04 14:08:17 NetworkManager[525]: <info>  [1733320000.7244] dhcp4 (eth0): option domain_name_servers => '227.15.115.242'
+2025-12-04 14:08:18 NetworkManager[828]: <info>  [1733320000.9774] dhcp4 (eth0): option domain_name_servers => '99.136.66.127'
+2025-12-04 14:08:21 kernel: [  674.266652] audit: type=1300 audit(1764853701.535:9721): arch=c000003e syscall=301 success=yes exit=0
+2025-12-04 14:08:23 audit: comm_marker group=LOTUS state=SEND_START correlation_id=6983692
+2025-12-04 14:08:24 kernel: [  398.536618] scheduler: tick processing delayed (23000us) on cpu7
+2025-12-04 14:08:27 kernel: [  105.305918] usb 1-5: USB disconnect, device number 18
+2025-12-04 14:08:28 kernel: [  175.395990] scheduler: tick processing delayed (53000us) on cpu5
+2025-12-04 14:08:29 kernel: [  893.859137] scheduler: tick processing delayed (50000us) on cpu0
+2025-12-04 14:08:32 kernel: [  289.797146] scheduler: tick processing delayed (16000us) on cpu3
+2025-12-04 14:08:34 kernel: [  684.133986] usb 1-6: USB disconnect, device number 2
+2025-12-04 14:08:35 kernel: [  651.198581] scheduler: tick processing delayed (22000us) on cpu0
+2025-12-04 14:08:37 kernel: [  567.256740] usb 1-2: USB disconnect, device number 10
+2025-12-04 14:08:40 kernel: [  489.834776] scheduler: tick processing delayed (6000us) on cpu1
+2025-12-04 14:08:41 kernel: [  530.981028] scheduler: tick processing delayed (22000us) on cpu6
+2025-12-04 14:08:43 kernel: [  241.411272] scheduler: tick processing delayed (20000us) on cpu2
+2025-12-04 14:08:45 kernel: [  383.722777] scheduler: tick processing delayed (24000us) on cpu1
+2025-12-04 14:08:47 kernel: [  203.725451] usb 1-6: USB disconnect, device number 4
+2025-12-04 14:08:50 kernel: [  850.796360] scheduler: tick processing delayed (19000us) on cpu6
+2025-12-04 14:08:52 kernel: [  122.838688] usb 1-6: USB disconnect, device number 9
+2025-12-04 14:08:54 kernel: [  488.561662] scheduler: tick processing delayed (2000us) on cpu7
+2025-12-04 14:08:56 kernel: [  292.314867] scheduler: tick processing delayed (2000us) on cpu7
+2025-12-04 14:08:57 kernel: [  367.691833] scheduler: tick processing delayed (26000us) on cpu6
+2025-12-04 14:08:59 kernel: [  493.710497] usb 1-3: USB disconnect, device number 16
+2025-12-04 14:09:00 kernel: [  632.290287] scheduler: tick processing delayed (39000us) on cpu2
+2025-12-04 14:09:03 kernel: [  391.996232] scheduler: tick processing delayed (26000us) on cpu5
+2025-12-04 14:09:04 kernel: [  481.710942] scheduler: tick processing delayed (42000us) on cpu1
+2025-12-04 14:09:05 kernel: [  951.284234] scheduler: tick processing delayed (29000us) on cpu2
+2025-12-04 14:09:07 kernel: [  407.566980] usb 1-1: USB disconnect, device number 10
+2025-12-04 14:09:10 kernel: [  586.190287] scheduler: tick processing delayed (39000us) on cpu0
+2025-12-04 14:09:13 kernel: [  354.440654] scheduler: tick processing delayed (54000us) on cpu1
+2025-12-04 14:09:14 kernel: [  529.383527] scheduler: tick processing delayed (34000us) on cpu3
+2025-12-04 14:09:16 kernel: [  668.892031] scheduler: tick processing delayed (30000us) on cpu3
+2025-12-04 14:09:18 kernel: [  765.460882] scheduler: tick processing delayed (7000us) on cpu6
+2025-12-04 14:09:19 kernel: [  666.497428] scheduler: tick processing delayed (38000us) on cpu0
+2025-12-04 14:09:21 kernel: [  100.689980] scheduler: tick processing delayed (55000us) on cpu1
+2025-12-04 14:09:24 kernel: [  177.842478] usb 1-5: USB disconnect, device number 7
+2025-12-04 14:09:26 kernel: [  307.629634] scheduler: tick processing delayed (26000us) on cpu4
+2025-12-04 14:09:28 kernel: [  327.713293] scheduler: tick processing delayed (19000us) on cpu0
+2025-12-04 14:09:30 kernel: [  995.352902] scheduler: tick processing delayed (57000us) on cpu6
+2025-12-04 14:09:31 kernel: [  699.190637] scheduler: tick processing delayed (33000us) on cpu0
+2025-12-04 14:09:34 kernel: [  821.829474] scheduler: tick processing delayed (18000us) on cpu7
+2025-12-04 14:09:37 kernel: [  718.538844] usb 1-7: USB disconnect, device number 20
+2025-12-04 14:09:40 kernel: [  398.322462] scheduler: tick processing delayed (40000us) on cpu4
+2025-12-04 14:09:42 kernel: [  189.522290] scheduler: tick processing delayed (10000us) on cpu2
+2025-12-04 14:09:45 kernel: [  124.216454] scheduler: tick processing delayed (34000us) on cpu2
+2025-12-04 14:09:47 kernel: [  297.130589] scheduler: tick processing delayed (26000us) on cpu5
+2025-12-04 14:09:49 kernel: [  825.831989] usb 1-1: USB disconnect, device number 10
+2025-12-04 14:09:52 kernel: [  769.981673] scheduler: tick processing delayed (55000us) on cpu6
+2025-12-04 14:09:54 kernel: [  729.891281] scheduler: tick processing delayed (54000us) on cpu6
+2025-12-04 14:09:55 kernel: [  265.944653] scheduler: tick processing delayed (38000us) on cpu4
+2025-12-04 14:09:57 kernel: [  105.517173] scheduler: tick processing delayed (28000us) on cpu2
+2025-12-04 14:09:59 kernel: [  724.686165] scheduler: tick processing delayed (40000us) on cpu4
+2025-12-04 14:10:00 kernel: [  867.343356] scheduler: tick processing delayed (18000us) on cpu2
+2025-12-04 14:10:03 kernel: [  695.869275] scheduler: tick processing delayed (38000us) on cpu7
+2025-12-04 14:10:06 kernel: [  844.709769] scheduler: tick processing delayed (26000us) on cpu3
+2025-12-04 14:10:09 kernel: [  247.924229] scheduler: tick processing delayed (3000us) on cpu5
+2025-12-04 14:10:12 kernel: [  261.849660] usb 1-2: USB disconnect, device number 12
+2025-12-04 14:10:13 kernel: [  819.618642] scheduler: tick processing delayed (2000us) on cpu4
+2025-12-04 14:10:15 kernel: [  851.631143] usb 1-2: USB disconnect, device number 6
+2025-12-04 14:10:18 kernel: [  565.431685] scheduler: tick processing delayed (42000us) on cpu0
+2025-12-04 14:10:19 kernel: [  297.457974] scheduler: tick processing delayed (28000us) on cpu4
+2025-12-04 14:10:20 kernel: [  828.748836] scheduler: tick processing delayed (35000us) on cpu3
+2025-12-04 14:10:23 kernel: [  534.164038] scheduler: tick processing delayed (2000us) on cpu1
+2025-12-04 14:10:24 kernel: [  692.138527] scheduler: tick processing delayed (34000us) on cpu7
+2025-12-04 14:10:27 kernel: [  508.209889] scheduler: tick processing delayed (30000us) on cpu6
+2025-12-04 14:10:28 kernel: [  331.331717] scheduler: tick processing delayed (23000us) on cpu5
+2025-12-04 14:10:30 kernel: [  266.335393] scheduler: tick processing delayed (18000us) on cpu1
+2025-12-04 14:10:33 kernel: [  695.738554] scheduler: tick processing delayed (42000us) on cpu7
+2025-12-04 14:10:35 kernel: [  825.240243] scheduler: tick processing delayed (30000us) on cpu4
+2025-12-04 14:10:38 kernel: [  208.897100] scheduler: tick processing delayed (3000us) on cpu7
+2025-12-04 14:10:40 kernel: [  829.362541] scheduler: tick processing delayed (2000us) on cpu2
+2025-12-04 14:10:41 kernel: [  706.686615] scheduler: tick processing delayed (53000us) on cpu4
+2025-12-04 14:10:42 kernel: [  903.863658] scheduler: tick processing delayed (29000us) on cpu3
+2025-12-04 14:10:44 kernel: [  955.459893] scheduler: tick processing delayed (39000us) on cpu6
+2025-12-04 14:10:47 kernel: [  568.981206] scheduler: tick processing delayed (6000us) on cpu3
+2025-12-04 14:10:50 kernel: [  357.183477] scheduler: tick processing delayed (42000us) on cpu2
+2025-12-04 14:10:51 kernel: [  859.666617] usb 1-4: USB disconnect, device number 12
+2025-12-04 14:10:53 kernel: [  143.245326] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:10:54 kernel: [  465.106576] scheduler: tick processing delayed (3000us) on cpu1
+2025-12-04 14:10:56 kernel: [  460.217349] scheduler: tick processing delayed (57000us) on cpu7
+2025-12-04 14:10:58 kernel: [  479.586120] scheduler: tick processing delayed (33000us) on cpu1
+2025-12-04 14:10:59 kernel: [  529.139834] scheduler: tick processing delayed (18000us) on cpu4
+2025-12-04 14:11:01 kernel: [  597.621984] scheduler: tick processing delayed (24000us) on cpu0
+2025-12-04 14:11:03 kernel: [  166.904744] scheduler: tick processing delayed (34000us) on cpu6
+2025-12-04 14:11:05 kernel: [  662.585993] scheduler: tick processing delayed (53000us) on cpu3
+2025-12-04 14:11:07 kernel: [  934.979665] scheduler: tick processing delayed (29000us) on cpu5
+2025-12-04 14:11:08 kernel: [  686.425175] scheduler: tick processing delayed (39000us) on cpu3
+2025-12-04 14:11:10 kernel: [  823.301083] scheduler: tick processing delayed (6000us) on cpu3
+2025-12-04 14:11:13 kernel: [  606.162264] usb 1-1: USB disconnect, device number 7
+2025-12-04 14:11:14 kernel: [  887.514791] scheduler: tick processing delayed (36000us) on cpu2
+2025-12-04 14:11:16 kernel: [  682.231009] usb 1-6: USB disconnect, device number 16
+2025-12-04 14:11:17 kernel: [  914.444550] scheduler: tick processing delayed (30000us) on cpu7
+2025-12-04 14:11:18 kernel: [  268.117343] scheduler: tick processing delayed (3000us) on cpu6
+2025-12-04 14:11:21 kernel: [  803.958662] usb 1-7: USB disconnect, device number 17
+2025-12-04 14:11:22 kernel: [  571.160131] scheduler: tick processing delayed (2000us) on cpu3
+2025-12-04 14:11:23 kernel: [  512.962260] scheduler: tick processing delayed (52000us) on cpu3
+2025-12-04 14:11:25 kernel: [  625.270297] usb 1-2: USB disconnect, device number 3
+2025-12-04 14:11:28 kernel: [  130.932285] scheduler: tick processing delayed (27000us) on cpu0
+2025-12-04 14:11:31 kernel: [  641.116345] scheduler: tick processing delayed (7000us) on cpu7
+2025-12-04 14:11:33 kernel: [  484.884325] scheduler: tick processing delayed (6000us) on cpu6
+2025-12-04 14:11:36 kernel: [  200.449691] usb 1-3: USB disconnect, device number 12
+2025-12-04 14:11:37 kernel: [  450.968555] scheduler: tick processing delayed (37000us) on cpu0
+2025-12-04 14:11:38 kernel: [  618.874680] usb 1-3: USB disconnect, device number 12
+2025-12-04 14:11:41 kernel: [  838.607225] scheduler: tick processing delayed (28000us) on cpu1
+2025-12-04 14:11:44 kernel: [  439.337634] scheduler: tick processing delayed (56000us) on cpu3
+2025-12-04 14:11:46 kernel: [  634.310142] scheduler: tick processing delayed (29000us) on cpu7
+2025-12-04 14:11:49 kernel: [  372.593550] scheduler: tick processing delayed (46000us) on cpu1
+2025-12-04 14:11:50 kernel: [  255.787668] usb 1-2: USB disconnect, device number 2
+2025-12-04 14:11:51 kernel: [  441.394452] scheduler: tick processing delayed (25000us) on cpu3
+2025-12-04 14:11:52 kernel: [  530.721638] scheduler: tick processing delayed (55000us) on cpu4
+2025-12-04 14:11:54 kernel: [  900.779995] scheduler: tick processing delayed (50000us) on cpu0
+2025-12-04 14:11:55 kernel: [  141.508761] scheduler: tick processing delayed (34000us) on cpu1
+2025-12-04 14:11:58 kernel: [  616.423618] scheduler: tick processing delayed (29000us) on cpu5
+2025-12-04 14:11:59 kernel: [  483.580695] scheduler: tick processing delayed (56000us) on cpu4
+2025-12-04 14:12:02 kernel: [  951.383863] scheduler: tick processing delayed (13000us) on cpu7
+2025-12-04 14:12:05 kernel: [  722.184147] scheduler: tick processing delayed (33000us) on cpu6
+2025-12-04 14:12:07 kernel: [  391.275090] usb 1-5: USB disconnect, device number 15
+2025-12-04 14:12:08 kernel: [  946.415327] scheduler: tick processing delayed (27000us) on cpu7
+2025-12-04 14:12:10 kernel: [  689.211949] usb 1-4: USB disconnect, device number 10
+2025-12-04 14:12:12 kernel: [  372.668877] scheduler: tick processing delayed (23000us) on cpu0
+2025-12-04 14:12:14 kernel: [  563.213073] scheduler: tick processing delayed (18000us) on cpu5
+2025-12-04 14:12:16 kernel: [  856.911142] usb 1-4: USB disconnect, device number 6
+2025-12-04 14:12:18 kernel: [  385.236673] scheduler: tick processing delayed (38000us) on cpu4
+2025-12-04 14:12:19 kernel: [  226.769785] scheduler: tick processing delayed (28000us) on cpu7
+2025-12-04 14:12:21 kernel: [  854.226325] scheduler: tick processing delayed (40000us) on cpu7
+2025-12-04 14:12:23 kernel: [  313.270648] scheduler: tick processing delayed (18000us) on cpu0
+2025-12-04 14:12:25 kernel: [  128.598519] scheduler: tick processing delayed (42000us) on cpu2
+2025-12-04 14:12:28 kernel: [  162.123820] scheduler: tick processing delayed (26000us) on cpu4
+2025-12-04 14:12:30 kernel: [  911.739014] usb 1-7: USB disconnect, device number 3
+2025-12-04 14:12:33 kernel: [  844.523301] scheduler: tick processing delayed (39000us) on cpu0
+2025-12-04 14:12:34 kernel: [  552.873743] scheduler: tick processing delayed (38000us) on cpu6
+2025-12-04 14:12:37 kernel: [  971.604128] scheduler: tick processing delayed (38000us) on cpu2
+2025-12-04 14:12:40 kernel: [  517.179909] scheduler: tick processing delayed (29000us) on cpu1
+2025-12-04 14:12:41 kernel: [  961.162745] scheduler: tick processing delayed (35000us) on cpu6
+2025-12-04 14:12:43 kernel: [  849.784474] scheduler: tick processing delayed (57000us) on cpu0
+2025-12-04 14:12:44 kernel: [  775.963809] usb 1-4: USB disconnect, device number 7
+2025-12-04 14:12:47 kernel: [  212.810996] scheduler: tick processing delayed (33000us) on cpu3
+2025-12-04 14:12:49 kernel: [  259.410602] usb 1-2: USB disconnect, device number 19
+2025-12-04 14:12:52 kernel: [  483.771488] scheduler: tick processing delayed (20000us) on cpu5
+2025-12-04 14:12:55 kernel: [  322.476041] usb 1-2: USB disconnect, device number 12
+2025-12-04 14:12:57 kernel: [  421.202960] scheduler: tick processing delayed (39000us) on cpu6
+2025-12-04 14:13:00 kernel: [  671.557660] scheduler: tick processing delayed (61000us) on cpu1
+2025-12-04 14:13:02 kernel: [  949.560258] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:13:04 kernel: [  410.752082] usb 1-5: USB disconnect, device number 16
+2025-12-04 14:13:05 kernel: [  147.721892] scheduler: tick processing delayed (25000us) on cpu1
+2025-12-04 14:13:06 kernel: [  315.305681] scheduler: tick processing delayed (55000us) on cpu2
+2025-12-04 14:13:09 kernel: [  735.140511] scheduler: tick processing delayed (50000us) on cpu4
+2025-12-04 14:13:10 kernel: [  990.836229] scheduler: tick processing delayed (38000us) on cpu5
+2025-12-04 14:13:13 kernel: [  864.421703] scheduler: tick processing delayed (25000us) on cpu7
+2025-12-04 14:13:16 kernel: [  109.709517] scheduler: tick processing delayed (24000us) on cpu5
+2025-12-04 14:13:17 kernel: [  334.844938] scheduler: tick processing delayed (10000us) on cpu1
+2025-12-04 14:13:18 kernel: [  603.328068] scheduler: tick processing delayed (53000us) on cpu0
+2025-12-04 14:13:21 kernel: [  797.328604] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:13:22 kernel: [  832.499955] scheduler: tick processing delayed (24000us) on cpu3
+2025-12-04 14:13:25 kernel: [  522.182647] scheduler: tick processing delayed (34000us) on cpu1
+2025-12-04 14:13:27 kernel: [  271.786389] usb 1-2: USB disconnect, device number 12
+2025-12-04 14:13:28 kernel: [  689.862562] scheduler: tick processing delayed (53000us) on cpu7
+2025-12-04 14:13:31 kernel: [  787.171233] scheduler: tick processing delayed (12000us) on cpu4
+2025-12-04 14:13:32 kernel: [  783.541827] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:13:35 audit: comm_marker group=LOTUS state=SEND_END correlation_id=8144392
+2025-12-04 14:13:38 kernel: [  565.949859] perf: interrupt took too long (2414 > 3540)
+2025-12-04 14:13:39 sshd[16575]: Connection closed by authenticating user systemd-network 187.234.195.116 port 54907 [preauth]
+2025-12-04 14:13:41 kernel: [  428.442076] perf: interrupt took too long (7537 > 3776)
+2025-12-04 14:13:42 sshd[19625]: Connection closed by authenticating user daemon 43.194.90.184 port 36868 [preauth]
+2025-12-04 14:13:44 kernel: [  817.868804] perf: interrupt took too long (7581 > 2434)
+2025-12-04 14:13:46 kernel: [  380.725867] ata7.4: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:13:49 kernel: [  652.769562] perf: interrupt took too long (3478 > 4781)
+2025-12-04 14:13:50 kernel: [  243.551652] perf: interrupt took too long (5750 > 2125)
+2025-12-04 14:13:52 kernel: [  248.223590] perf: interrupt took too long (4020 > 2750)
+2025-12-04 14:13:55 kernel: [  757.700927] scsi4.10: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:13:58 kernel: [  955.751141] perf: interrupt took too long (6790 > 4579)
+2025-12-04 14:13:59 systemd[1]: Starting D-Bus for UID 1974.
+2025-12-04 14:14:01 kernel: [  998.920876] perf: interrupt took too long (4926 > 2374)
+2025-12-04 14:14:03 sshd[14753]: Connection closed by authenticating user daemon 169.108.84.6 port 34603 [preauth]
+2025-12-04 14:14:04 sshd[10783]: Connection closed by authenticating user daemon 97.219.7.31 port 61339 [preauth]
+2025-12-04 14:14:06 kernel: [  673.611166] ata3.5: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:14:07 systemd[1]: Started System Logging for UID 1203.
+2025-12-04 14:14:09 kernel: [  108.694494] perf: interrupt took too long (8716 > 4975)
+2025-12-04 14:14:11 kernel: [  860.138506] perf: interrupt took too long (2199 > 4996)
+2025-12-04 14:14:12 kernel: [  326.560414] perf: interrupt took too long (8394 > 2705)
+2025-12-04 14:14:15 kernel: [  913.497522] perf: interrupt took too long (2245 > 2765)
+2025-12-04 14:14:16 kernel: [  438.853600] perf: interrupt took too long (2779 > 3868)
+2025-12-04 14:14:19 kernel: [  281.771943] perf: interrupt took too long (5873 > 2456)
+2025-12-04 14:14:21 kernel: [  366.174412] scsi8.10: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:14:23 systemd[1]: Stopped System Logging for UID 1917.
+2025-12-04 14:14:25 kernel: [  594.952985] perf: interrupt took too long (5871 > 2783)
+2025-12-04 14:14:28 kernel: [  294.357431] perf: interrupt took too long (4958 > 3074)
+2025-12-04 14:14:29 kernel: [  778.801091] scsi8.15: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:14:32 sshd[17500]: Connection closed by authenticating user systemd-network 175.49.136.50 port 31275 [preauth]
+2025-12-04 14:14:34 sshd[11579]: Connection closed by authenticating user systemd-network 83.238.64.170 port 36454 [preauth]
+2025-12-04 14:14:35 kernel: [  960.868127] scsi4.5: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x6 frozen
+2025-12-04 14:14:36 kernel: [  716.526802] perf: interrupt took too long (3265 > 4244)
+2025-12-04 14:14:37 sshd[11453]: Connection closed by authenticating user systemd-network 123.98.7.231 port 40244 [preauth]
+2025-12-04 14:14:40 systemd[1]: Stopped Login Service for UID 1677.
+2025-12-04 14:14:43 systemd[1]: Stopped Login Service for UID 1033.
+2025-12-04 14:14:44 audit: comm_marker group=SPIRE state=SEND_START correlation_id=7724373
+2025-12-04 14:14:45 kernel: [  124.429469] scheduler: tick processing delayed (23000us) on cpu1
+2025-12-04 14:14:47 kernel: [  575.240931] scheduler: tick processing delayed (54000us) on cpu2
+2025-12-04 14:14:48 kernel: [  902.693965] scheduler: tick processing delayed (14000us) on cpu0
+2025-12-04 14:14:50 kernel: [  844.199766] scheduler: tick processing delayed (17000us) on cpu6
+2025-12-04 14:14:52 kernel: [  404.607067] scheduler: tick processing delayed (19000us) on cpu6
+2025-12-04 14:14:54 kernel: [  533.179464] scheduler: tick processing delayed (22000us) on cpu2
+2025-12-04 14:14:55 kernel: [  204.875241] scheduler: tick processing delayed (10000us) on cpu6
+2025-12-04 14:14:58 kernel: [  451.396915] scheduler: tick processing delayed (6000us) on cpu2
+2025-12-04 14:15:00 kernel: [  958.661476] scheduler: tick processing delayed (24000us) on cpu5
+2025-12-04 14:15:01 kernel: [  734.700754] scheduler: tick processing delayed (19000us) on cpu5
+2025-12-04 14:15:04 kernel: [  511.876342] scheduler: tick processing delayed (2000us) on cpu7
+2025-12-04 14:15:06 kernel: [  806.121479] scheduler: tick processing delayed (4000us) on cpu1
+2025-12-04 14:15:07 kernel: [  714.668571] scheduler: tick processing delayed (28000us) on cpu0
+2025-12-04 14:15:09 kernel: [  403.480182] scheduler: tick processing delayed (55000us) on cpu4
+2025-12-04 14:15:10 kernel: [  996.868643] scheduler: tick processing delayed (58000us) on cpu6
+2025-12-04 14:15:12 kernel: [  449.848054] scheduler: tick processing delayed (39000us) on cpu1
+2025-12-04 14:15:13 kernel: [  143.588425] scheduler: tick processing delayed (27000us) on cpu4
+2025-12-04 14:15:14 kernel: [  839.586903] scheduler: tick processing delayed (24000us) on cpu0
+2025-12-04 14:15:16 kernel: [  327.615751] scheduler: tick processing delayed (10000us) on cpu4
+2025-12-04 14:15:18 kernel: [  671.447089] scheduler: tick processing delayed (46000us) on cpu5
+2025-12-04 14:15:21 kernel: [  414.563692] scheduler: tick processing delayed (26000us) on cpu0
+2025-12-04 14:15:22 kernel: [  769.848232] scheduler: tick processing delayed (23000us) on cpu3
+2025-12-04 14:15:23 kernel: [  947.462571] scheduler: tick processing delayed (17000us) on cpu7
+2025-12-04 14:15:25 kernel: [  546.904595] scheduler: tick processing delayed (47000us) on cpu5
+2025-12-04 14:15:26 kernel: [  237.633726] scheduler: tick processing delayed (9000us) on cpu3
+2025-12-04 14:15:27 kernel: [  830.195082] scheduler: tick processing delayed (6000us) on cpu5
+2025-12-04 14:15:28 kernel: [  943.542771] scheduler: tick processing delayed (2000us) on cpu4
+2025-12-04 14:15:30 kernel: [  833.555821] scheduler: tick processing delayed (34000us) on cpu1
+2025-12-04 14:15:32 kernel: [  499.731342] scheduler: tick processing delayed (31000us) on cpu5
+2025-12-04 14:15:33 kernel: [  560.767263] scheduler: tick processing delayed (23000us) on cpu6
+2025-12-04 14:15:35 kernel: [  801.958974] scheduler: tick processing delayed (50000us) on cpu4
+2025-12-04 14:15:36 kernel: [  671.691479] scheduler: tick processing delayed (48000us) on cpu0
+2025-12-04 14:15:38 kernel: [  529.795755] scheduler: tick processing delayed (25000us) on cpu1
+2025-12-04 14:15:39 kernel: [  663.264372] scheduler: tick processing delayed (23000us) on cpu5
+2025-12-04 14:15:40 kernel: [  239.586672] scheduler: tick processing delayed (17000us) on cpu5
+2025-12-04 14:15:41 kernel: [  495.210076] scheduler: tick processing delayed (33000us) on cpu3
+2025-12-04 14:15:42 kernel: [  281.909195] scheduler: tick processing delayed (27000us) on cpu1
+2025-12-04 14:15:43 kernel: [  516.884830] scheduler: tick processing delayed (7000us) on cpu6
+2025-12-04 14:15:45 kernel: [  549.182978] scheduler: tick processing delayed (6000us) on cpu3
+2025-12-04 14:15:47 kernel: [  764.931067] scheduler: tick processing delayed (47000us) on cpu2
+2025-12-04 14:15:48 kernel: [  586.816230] scheduler: tick processing delayed (26000us) on cpu2
+2025-12-04 14:15:49 kernel: [  329.802606] scheduler: tick processing delayed (7000us) on cpu7
+2025-12-04 14:15:52 kernel: [  535.128464] scheduler: tick processing delayed (62000us) on cpu3
+2025-12-04 14:15:53 kernel: [  641.802554] scheduler: tick processing delayed (39000us) on cpu6
+2025-12-04 14:15:56 kernel: [  662.466658] scheduler: tick processing delayed (26000us) on cpu2
+2025-12-04 14:15:58 kernel: [  542.328214] scheduler: tick processing delayed (35000us) on cpu6
+2025-12-04 14:16:00 kernel: [  567.580918] scheduler: tick processing delayed (2000us) on cpu0
+2025-12-04 14:16:01 kernel: [  484.955236] scheduler: tick processing delayed (56000us) on cpu4
+2025-12-04 14:16:04 kernel: [  419.386856] scheduler: tick processing delayed (27000us) on cpu1
+2025-12-04 14:16:05 kernel: [  206.488509] scheduler: tick processing delayed (7000us) on cpu2
+2025-12-04 14:16:08 kernel: [  989.484321] scheduler: tick processing delayed (22000us) on cpu4
+2025-12-04 14:16:10 kernel: [  187.664622] scheduler: tick processing delayed (47000us) on cpu2
+2025-12-04 14:16:12 kernel: [  379.355751] scheduler: tick processing delayed (9000us) on cpu3
+2025-12-04 14:16:13 kernel: [  206.526642] scheduler: tick processing delayed (8000us) on cpu0
+2025-12-04 14:16:14 kernel: [  170.937531] scheduler: tick processing delayed (10000us) on cpu5
+2025-12-04 14:16:17 kernel: [  137.266895] scheduler: tick processing delayed (38000us) on cpu0
+2025-12-04 14:16:18 kernel: [  577.904403] scheduler: tick processing delayed (25000us) on cpu3
+2025-12-04 14:16:20 kernel: [  599.169329] scheduler: tick processing delayed (23000us) on cpu7
+2025-12-04 14:16:23 kernel: [  384.115297] scheduler: tick processing delayed (18000us) on cpu5
+2025-12-04 14:16:26 kernel: [  946.628578] scheduler: tick processing delayed (58000us) on cpu6
+2025-12-04 14:16:27 kernel: [  907.401239] scheduler: tick processing delayed (12000us) on cpu2
+2025-12-04 14:16:30 kernel: [  976.445992] scheduler: tick processing delayed (35000us) on cpu7
+2025-12-04 14:16:31 kernel: [  408.300139] scheduler: tick processing delayed (2000us) on cpu5
+2025-12-04 14:16:34 kernel: [  289.574220] scheduler: tick processing delayed (20000us) on cpu2
+2025-12-04 14:16:35 kernel: [  519.932685] scheduler: tick processing delayed (30000us) on cpu6
+2025-12-04 14:16:37 kernel: [  774.947039] scheduler: tick processing delayed (7000us) on cpu4
+2025-12-04 14:16:40 kernel: [  671.438999] scheduler: tick processing delayed (6000us) on cpu6
+2025-12-04 14:16:42 kernel: [  115.266189] scheduler: tick processing delayed (47000us) on cpu5
+2025-12-04 14:16:45 kernel: [  801.956169] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:16:46 kernel: [  533.960483] scheduler: tick processing delayed (7000us) on cpu3
+2025-12-04 14:16:47 kernel: [  262.851768] scheduler: tick processing delayed (6000us) on cpu2
+2025-12-04 14:16:48 kernel: [  568.600337] scheduler: tick processing delayed (51000us) on cpu1
+2025-12-04 14:16:49 kernel: [  637.297371] scheduler: tick processing delayed (26000us) on cpu3
+2025-12-04 14:16:50 kernel: [  995.690995] scheduler: tick processing delayed (3000us) on cpu4
+2025-12-04 14:16:51 kernel: [  514.287415] scheduler: tick processing delayed (2000us) on cpu5
+2025-12-04 14:16:54 kernel: [  856.621345] scheduler: tick processing delayed (49000us) on cpu7
+2025-12-04 14:16:57 kernel: [  403.890646] scheduler: tick processing delayed (29000us) on cpu4
+2025-12-04 14:16:59 kernel: [  804.739648] scheduler: tick processing delayed (39000us) on cpu6
+2025-12-04 14:17:02 kernel: [  199.282908] scheduler: tick processing delayed (62000us) on cpu5
+2025-12-04 14:17:04 kernel: [  916.797576] scheduler: tick processing delayed (53000us) on cpu4
+2025-12-04 14:17:07 kernel: [  921.249303] scheduler: tick processing delayed (28000us) on cpu4
+2025-12-04 14:17:08 kernel: [  490.689867] scheduler: tick processing delayed (55000us) on cpu2
+2025-12-04 14:17:11 kernel: [  386.181272] scheduler: tick processing delayed (14000us) on cpu4
+2025-12-04 14:17:14 kernel: [  133.135779] scheduler: tick processing delayed (48000us) on cpu7
+2025-12-04 14:17:16 kernel: [  651.680348] scheduler: tick processing delayed (28000us) on cpu3
+2025-12-04 14:17:19 kernel: [  866.766212] scheduler: tick processing delayed (3000us) on cpu6
+2025-12-04 14:17:22 kernel: [  841.481670] scheduler: tick processing delayed (57000us) on cpu1
+2025-12-04 14:17:24 audit: comm_marker group=SPIRE state=SEND_END correlation_id=1722780
+2025-12-04 14:17:25 sshd[3118]: Failed to
+2025-12-04 14:17:28 NetworkManager[7884]: Stopped
+2025-12-04 14:17:30 cron[704]: Stopped
+2025-12-04 14:17:33 systemd[1860]: Stopped
+2025-12-04 14:17:36 cron[4908]: Started
+2025-12-04 14:17:38 dbus-daemon[2572]: Reloading
+2025-12-04 14:17:39 systemd[7758]: Stopped
+2025-12-04 14:17:41 chronyd[2300]: Failed to
+2025-12-04 14:17:43 NetworkManager[9440]: Failed to
+2025-12-04 14:17:45 cron[1934]: Reloading
+2025-12-04 14:17:47 chronyd[9733]: Stopped
+2025-12-04 14:17:50 dbus-daemon[8964]: Failed to
+2025-12-04 14:17:53 chronyd[3888]: Started
+2025-12-04 14:17:55 NetworkManager[1550]: Stopped
+2025-12-04 14:17:57 sshd[4328]: Stopped
+2025-12-04 14:17:58 cron[9185]: Started
+2025-12-04 14:18:01 NetworkManager[1318]: Stopped
+2025-12-04 14:18:02 chronyd[2847]: Stopped
+2025-12-04 14:18:05 chronyd[7770]: Reloading
+2025-12-04 14:18:06 NetworkManager[1581]: Failed to
+2025-12-04 14:18:09 audit: comm_marker group=LOTUS state=PAYLOAD_START correlation_id=4633653
+2025-12-04 14:18:10 kernel: [  568.640174] scheduler: tick processing delayed (8000us) on cpu0
+2025-12-04 14:18:11 kernel: [  169.270824] scheduler: tick processing delayed (17000us) on cpu5
+2025-12-04 14:18:14 kernel: [  433.671786] scheduler: tick processing delayed (53000us) on cpu2
+2025-12-04 14:18:15 kernel: [  313.892988] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:18:16 kernel: [  402.166872] scheduler: tick processing delayed (26000us) on cpu1
+2025-12-04 14:18:18 kernel: [  734.303703] scheduler: tick processing delayed (5000us) on cpu2
+2025-12-04 14:18:20 kernel: [  666.391570] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:18:23 kernel: [  201.691650] scheduler: tick processing delayed (18000us) on cpu4
+2025-12-04 14:18:26 kernel: [  645.915474] scheduler: tick processing delayed (49000us) on cpu1
+2025-12-04 14:18:29 kernel: [  341.409511] scheduler: tick processing delayed (13000us) on cpu5
+2025-12-04 14:18:32 kernel: [  332.611742] scheduler: tick processing delayed (17000us) on cpu1
+2025-12-04 14:18:34 kernel: [  815.996300] scheduler: tick processing delayed (33000us) on cpu2
+2025-12-04 14:18:37 kernel: [  389.664396] scheduler: tick processing delayed (21000us) on cpu4
+2025-12-04 14:18:38 kernel: [  285.246311] scheduler: tick processing delayed (63000us) on cpu3
+2025-12-04 14:18:40 kernel: [  116.660663] scheduler: tick processing delayed (6000us) on cpu6
+2025-12-04 14:18:43 kernel: [  944.950051] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:18:46 kernel: [  244.361408] scheduler: tick processing delayed (38000us) on cpu3
+2025-12-04 14:18:47 kernel: [  966.224572] scheduler: tick processing delayed (49000us) on cpu6
+2025-12-04 14:18:48 kernel: [  665.211994] scheduler: tick processing delayed (23000us) on cpu0
+2025-12-04 14:18:51 kernel: [  832.295182] scheduler: tick processing delayed (17000us) on cpu1
+2025-12-04 14:18:54 kernel: [  556.692215] scheduler: tick processing delayed (38000us) on cpu3
+2025-12-04 14:18:56 kernel: [  463.798238] scheduler: tick processing delayed (37000us) on cpu0
+2025-12-04 14:18:57 kernel: [  915.876549] scheduler: tick processing delayed (25000us) on cpu2
+2025-12-04 14:18:58 kernel: [  593.813193] scheduler: tick processing delayed (15000us) on cpu2
+2025-12-04 14:19:00 kernel: [  118.615084] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:19:01 kernel: [  395.450767] scheduler: tick processing delayed (50000us) on cpu7
+2025-12-04 14:19:04 kernel: [  793.345492] scheduler: tick processing delayed (61000us) on cpu3
+2025-12-04 14:19:07 kernel: [  524.990165] scheduler: tick processing delayed (6000us) on cpu1
+2025-12-04 14:19:10 kernel: [  436.685818] scheduler: tick processing delayed (17000us) on cpu2
+2025-12-04 14:19:12 kernel: [  516.733140] scheduler: tick processing delayed (50000us) on cpu6
+2025-12-04 14:19:13 kernel: [  851.681621] scheduler: tick processing delayed (53000us) on cpu7
+2025-12-04 14:19:16 kernel: [  365.935997] scheduler: tick processing delayed (6000us) on cpu1
+2025-12-04 14:19:18 kernel: [  827.641682] scheduler: tick processing delayed (15000us) on cpu5
+2025-12-04 14:19:19 kernel: [  548.348775] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:19:20 kernel: [  481.733149] scheduler: tick processing delayed (54000us) on cpu3
+2025-12-04 14:19:23 kernel: [  191.743288] scheduler: tick processing delayed (61000us) on cpu6
+2025-12-04 14:19:26 kernel: [  511.540371] scheduler: tick processing delayed (18000us) on cpu5
+2025-12-04 14:19:28 kernel: [  327.340225] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:19:30 kernel: [  110.372160] scheduler: tick processing delayed (12000us) on cpu2
+2025-12-04 14:19:31 kernel: [  698.728990] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:19:34 kernel: [  243.639613] scheduler: tick processing delayed (2000us) on cpu4
+2025-12-04 14:19:36 kernel: [  213.129760] scheduler: tick processing delayed (5000us) on cpu1
+2025-12-04 14:19:39 kernel: [  881.117610] scheduler: tick processing delayed (21000us) on cpu7
+2025-12-04 14:19:40 kernel: [  111.763142] scheduler: tick processing delayed (5000us) on cpu3
+2025-12-04 14:19:42 kernel: [  194.360654] scheduler: tick processing delayed (20000us) on cpu3
+2025-12-04 14:19:45 kernel: [  122.993385] scheduler: tick processing delayed (1000us) on cpu0
+2025-12-04 14:19:47 kernel: [  389.902001] scheduler: tick processing delayed (20000us) on cpu6
+2025-12-04 14:19:48 kernel: [  262.955369] workqueue: writeback workqueue: Long running work item detected
+2025-12-04 14:19:51 kernel: [  642.196379] scheduler: tick processing delayed (17000us) on cpu3
+2025-12-04 14:19:53 kernel: [  253.632242] scheduler: tick processing delayed (2000us) on cpu3
+2025-12-04 14:19:54 kernel: [  714.864918] scheduler: tick processing delayed (50000us) on cpu0
+2025-12-04 14:19:55 kernel: [  780.218748] scheduler: tick processing delayed (19000us) on cpu5
+2025-12-04 14:19:57 kernel: [  641.325080] scheduler: tick processing delayed (2000us) on cpu4
+2025-12-04 14:19:59 kernel: [  591.504123] scheduler: tick processing delayed (50000us) on cpu3
+2025-12-04 14:20:00 kernel: [  862.175878] scheduler: tick processing delayed (46000us) on cpu5
+2025-12-04 14:20:02 kernel: [  929.270257] scheduler: tick processing delayed (8000us) on cpu7
+2025-12-04 14:20:05 kernel: [  403.285161] scheduler: tick processing delayed (1000us) on cpu6
+2025-12-04 14:20:08 kernel: [  166.245023] scheduler: tick processing delayed (18000us) on cpu4
+2025-12-04 14:20:09 kernel: [  632.735634] scheduler: tick processing delayed (21000us) on cpu7
+2025-12-04 14:20:10 audit: comm_marker group=LOTUS state=PAYLOAD_END correlation_id=2057427
+2025-12-04 14:20:13 chronyd[439]: Source 48.250.49.56 replaced with 13.162.134.42
+2025-12-04 14:20:16 NetworkManager[650]: <info>  [1733320000.5438] policy: set 'ens33' (eth0) as default
+2025-12-04 14:20:17 NetworkManager[618]: <info>  [1733320000.1825] policy: set 'wlan0' (eth0) as default
+2025-12-04 14:20:19 chronyd[652]: Source 28.126.196.97 replaced with 60.20.159.51
+2025-12-04 14:20:21 systemd[1]: session-98.scope: Succeeded.
+2025-12-04 14:20:22 systemd[1]: session-182.scope: Succeeded.
+2025-12-04 14:20:24 chronyd[519]: Source 196.191.240.173 replaced with 59.107.147.44
+2025-12-04 14:20:25 kernel: [  889.642603] audit: type=1106 audit(1764854425.640:9904): pid=4663 comm="rsyslogd" exe="/usr/bin/rsyslogd" res=success
+2025-12-04 14:20:27 chronyd[488]: Source 47.217.93.168 replaced with 49.66.231.146
+2025-12-04 14:20:30 kernel: [  299.411245] audit: type=1106 audit(1764854430.363:7604): pid=5756 comm="dbus-daemon" exe="/usr/bin/dbus-daemon" res=success
+2025-12-04 14:20:32 chronyd[647]: Source 106.66.128.119 replaced with 14.158.241.246
+2025-12-04 14:20:34 NetworkManager[962]: <info>  [1733320000.6759] policy: set 'eth0' (wlan0) as default
+2025-12-04 14:20:35 chronyd[533]: Source 78.28.183.119 replaced with 159.7.192.73
+2025-12-04 14:20:36 chronyd[474]: Source 99.240.12.133 replaced with 199.194.10.137
+2025-12-04 14:20:37 chronyd[513]: Source 229.67.99.27 replaced with 56.194.132.253
+2025-12-04 14:20:38 NetworkManager[780]: <info>  [1733320000.7004] policy: set 'ens33' (wlan0) as default
+2025-12-04 14:20:39 NetworkManager[623]: <info>  [1733320000.3977] policy: set 'eth0' (ens33) as default
+2025-12-04 14:20:41 NetworkManager[622]: <info>  [1733320000.4666] policy: set 'wlan0' (ens33) as default
+2025-12-04 14:20:43 kernel: [  963.854744] audit: type=1106 audit(1764854443.567:2435): pid=1734 comm="cron" exe="/usr/bin/chronyd" res=success
+2025-12-04 14:20:46 systemd[1]: user-74.scope: Succeeded.
+2025-12-04 14:20:49 chronyd[762]: Source 123.79.227.43 replaced with 176.77.222.228
+2025-12-04 14:20:51 NetworkManager[775]: <info>  [1733320000.7428] policy: set 'ens33' (ens33) as default
+2025-12-04 14:20:54 chronyd[493]: Source 58.71.2.113 replaced with 7.195.245.252
+2025-12-04 14:20:57 systemd[1]: user-60.scope: Succeeded.
+2025-12-04 14:21:00 NetworkManager[779]: <info>  [1733320000.2049] policy: set 'wlan0' (wlan0) as default
+2025-12-04 14:21:01 chronyd[470]: Source 108.171.142.31 replaced with 12.88.170.84
+2025-12-04 14:21:03 chronyd[519]: Source 224.210.203.36 replaced with 21.76.167.35
+2025-12-04 14:21:06 chronyd[567]: Source 84.132.127.60 replaced with 136.86.246.58
+2025-12-04 14:21:07 NetworkManager[806]: <info>  [1733320000.8495] policy: set 'eth0' (ens33) as default
+2025-12-04 14:21:08 kernel: [  715.549151] audit: type=1106 audit(1764854468.929:3489): pid=5252 comm="NetworkManager" exe="/usr/bin/cron" res=success
+2025-12-04 14:21:09 chronyd[481]: Source 61.234.89.128 replaced with 34.161.85.119
+2025-12-04 14:21:10 systemd[1]: user-138.scope: Succeeded.
+2025-12-04 14:21:13 systemd[1]: user-40.scope: Succeeded.
+2025-12-04 14:21:14 NetworkManager[703]: <info>  [1733320000.3949] policy: set 'wlan0' (ens33) as default
+2025-12-04 14:21:15 chronyd[762]: Source 33.25.215.243 replaced with 217.206.188.124
+2025-12-04 14:21:17 NetworkManager[695]: <info>  [1733320000.5679] policy: set 'ens33' (ens33) as default
+2025-12-04 14:21:19 systemd[1]: session-2.scope: Succeeded.
+2025-12-04 14:21:22 kernel: [  373.989647] audit: type=1106 audit(1764854482.917:2044): pid=7305 comm="chronyd" exe="/usr/bin/cron" res=success
+2025-12-04 14:21:25 chronyd[725]: Source 49.85.146.192 replaced with 73.35.16.50
+2025-12-04 14:21:27 kernel: [  603.279733] audit: type=1106 audit(1764854487.180:6108): pid=3769 comm="chronyd" exe="/usr/bin/NetworkManager" res=success

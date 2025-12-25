@@ -1,0 +1,14 @@
+aaaabaaacaaadaaaeaaafaaagaaahaaaiaaajaaakaaalaaamaaanaaaoaaapaaalongcubu
+
+
+
+void vuln(void)
+
+{
+  undefined1 local_48 [64];
+  
+  puts("Welcome to the Archive. Enter your data:");
+  read(0,local_48,200);
+  return;
+}
+
